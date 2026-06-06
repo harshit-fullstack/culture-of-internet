@@ -1,0 +1,135 @@
+@media (max-width: 1200px) {
+  .banner .head h1 {
+    font-size: 6em;
+  }
+
+  .banner .round {
+    width: 180px;
+    height: 220px;
+    top: 20%;
+    left: calc(50% - 71px);
+  }
+
+  .banner .round .round-photo img {
+    width: 75%;
+    height: 75%;
+  }
+
+  .banner .model {
+    width: 90%;
+    height: 65vh;
+    left: 5.5vw;
+  }
+
+}
+
+@media (max-width: 992px) {
+  .banner .head h1 {
+    font-size: 6em;
+  }
+
+  .banner .round {
+    width: 160px;
+    height: 200px;
+    top: 30%;
+    left: calc(50% - 60px);
+
+  }
+
+  .banner .round .round-photo {
+    transform: rotateY(calc((var(--position) - 1) * (360 / var(--quantity)) * 1deg)) translateZ(350px);
+  }
+
+  .banner .round .round-photo img {
+    width: 75%;
+    height: 75%;
+  }
+
+  .banner .model {
+    width: 93%;
+    height: 59vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner .head h1 {
+    font-size: 3em;
+  }
+
+  .banner .round {
+    width: 130px;
+    height: 180px;
+    top: 32%;
+    left: calc(50% - 45px);
+  }
+
+  .banner .round .round-photo {
+    transform: rotateY(calc((var(--position) - 1) * (360 / var(--quantity)) * 1deg)) translateZ(220px);
+
+  }
+
+  .banner .round .round-photo img {
+    width: 67%;
+    height: 67%;
+  }
+
+  .banner>h1 {
+    font-size: 35px;
+  }
+
+  .banner .model {
+    width: 93%;
+    height: 55vh;
+  }
+
+  .second .banner .normal {
+    flex-direction: column;
+    /* Stack items vertically */
+    align-items: center;
+    /* Center them */
+  }
+ 
+
+  .second .banner .information div {
+    width: 80vw;
+    /* Increase width for better visibility */
+  }
+}
+
+@media (max-width: 480px) {
+  .banner .head h1 {
+    font-size: 2.5em;
+  }
+
+  .banner .round {
+    width: 100px;
+    height: 150px;
+    top: 40%;
+    left: calc(50% - 45px);
+  }
+
+  .banner .round .round-photo {
+    transform: rotateY(calc((var(--position) - 1) * (360 / var(--quantity)) * 1deg)) translateZ(250px);
+  }
+
+  .banner .round .round-photo img {
+    width: 70%;
+    height: 70%;
+  }
+
+  .banner>h1 {
+    font-size: 25px;
+  }
+
+  .banner .model {
+    width: 86%;
+    height: 44vh;
+    left: 5.7vw;
+
+  }
+  .text-content h1{
+    font-size: 1.5rem;
+  }
+}
+
+

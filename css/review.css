@@ -1,0 +1,28 @@
+.reviewbox {
+    height: 500px;
+    box-sizing: border-box;
+    background: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3.4px 2.7px -30px rgba(0, 0, 0, .059), 0 8.2px 8.9px -30px rgba(0, 0, 0, .071), 0 25px 40px -30px rgba(0, 0, 0, .2);
+}
+
+.decripitions{
+    font-family: open sans,sans-serif;
+    color: black;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 22px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+.revipara{
+    color: #e60072;
+    letter-spacing: .5px;
+    font-size: 16px;
+    font-weight: 400;
+}
+.revihead{
+    color: #050748;
+    font-weight: 600;font-size: 34px;
+}

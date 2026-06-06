@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+.guest-post-header {
+  color: #0a0a0a;
+  padding: 50px 0px 30px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.guest-post-header h1 {
+  margin: 0;
+  font-size: 2.8em;
+  font-weight: 700;
+}
+
+.guest-post-header p {
+  margin-top: 10px;
+  font-size: 1.2em;
+  font-weight: 400;
+}
+
+.guest-post-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.4;
+}
+
+.guest-post-heading {
+  color: #000000;
+  margin-top: 40px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.guest-post-list {
+  padding-left: 25px;
+}
+
+.guest-post-list li {
+  margin-bottom: 10px;
+}
+
+.guest-post-highlight {
+  color: red;
+  font-weight: bold;
+}
+
+.guest-post-container a {
+  color: red;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.guest-post-container a:hover {
+  text-decoration: underline;
+}
+
+
+.guest-post-flex-wrapper {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Makes it responsive on smaller screens */
+}
+
+.guest-post-content {
+  flex: 1 1 55%;
+  min-width: 280px;
+}
+
+.guest-post-image {
+  flex: 1 1 40%;
+  min-width: 250px;
+  text-align: right;
+}
+
+.guest-post-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+@media (max-width: 768px) {
+  .guest-post-flex-wrapper {
+    flex-direction: column;
+  }
+
+  .guest-post-image {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
